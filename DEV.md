@@ -53,11 +53,11 @@
           "documents": [
               {
                   "document_id": 42,
-                  "count": 8
+                  "word_tf": 0.01
               },
               {
                   "document_id": 43,
-                  "count": 2
+                  "word_tf": 0.05
               }
           ]
       },
@@ -66,11 +66,11 @@
           "documents": [
               {
                   "document_id": 42,
-                  "count": 4
+                  "word_tf": 0.003
               },
               {
                   "document_id": 43,
-                  "count": 3
+                  "word_tf": 0.2
               }
           ]
       }
@@ -82,4 +82,4 @@
       * `total_count`: `int` - кол-во вхождений слова в весь корпус проиндекированных документов
       * `documents`: `list` - список документов, в которых встречалось рассматриваемое слово
         * `document_id`: `int` - ключ документа в `DocumentStorage`
-        * `count`: `int` - кол-во вхождений слова в рассматриваемый документ
+        * `word_tf`: `float` - TF-индекс слова в документе
