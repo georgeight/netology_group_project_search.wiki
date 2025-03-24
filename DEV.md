@@ -48,32 +48,26 @@
 
   ```json
   {
-      "word_1": {
-          "total_count": 666,
-          "documents": [
-              {
-                  "document_id": 42,
-                  "word_tf": 0.01
-              },
-              {
-                  "document_id": 43,
-                  "word_tf": 0.05
-              }
-          ]
-      },
-      "word_2": {
-          "total_count": 111,
-          "documents": [
-              {
-                  "document_id": 42,
-                  "word_tf": 0.003
-              },
-              {
-                  "document_id": 43,
-                  "word_tf": 0.2
-              }
-          ]
-      }
+      "word_1": [
+          {
+              "document_id": 42,
+              "word_tf": 0.01
+          },
+          {
+              "document_id": 43,
+              "word_tf": 0.05
+          }
+      ],
+      "word_2": [
+          {
+              "document_id": 42,
+              "word_tf": 0.003
+          },
+          {
+              "document_id": 43,
+              "word_tf": 0.2
+          }
+      ]
   }
   ```
 
